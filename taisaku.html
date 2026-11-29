@@ -1,4 +1,8 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>文化学園長野高校 学力検査 設問別対策</title>
 <style>
 :root{--ink:#33304a;--bg:#fffdf7;--ans:#e0457b;--dia:#e0203a;--hint:#fff2a8;--hintb:#f2c200}
@@ -125,7 +129,7 @@ const SN={english:'🔤 英語',math:'🔢 数学',japanese:'📖 国語',scienc
 let sb='english',cq=null,allx=false,cur=null;
 try{const s=JSON.parse(localStorage.getItem('tk_sel')||'null');if(s&&DATA[s[0]]){sb=s[0];cq=s[1];allx=!!s[2]}}catch(_){}
 const LD={};
-function load(k){return LD[k]||(LD[k]=new Promise((res,rej)=>{if(window.IMG&&IMG[k])return res();const s=document.createElement('script');s.src=k+'.js';s.onload=res;s.onerror=()=>{delete LD[k];rej()};document.head.appendChild(s)}))}
+function load(k){return LD[k]||(LD[k]=new Promise((res,rej)=>{if(window.IMG&&IMG[k])return res();const s=document.createElement('script');s.src=k+'.js?v=2611290001';s.onload=res;s.onerror=()=>{delete LD[k];rej()};document.head.appendChild(s)}))}
 function esc(t){return String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
 const TOK="(?:\\d+(?:\\.\\d+)?(?:√\\d+)?[a-zℓπ]?²?|[a-zℓπ]|√\\d+)";
 const NUMP="(?:\\(([^()\\n]{1,40})\\)|(?<![A-Za-z0-9.ℓπ])("+TOK+")(?![A-Za-z]))";
